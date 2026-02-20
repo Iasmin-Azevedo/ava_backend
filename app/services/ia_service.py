@@ -1,7 +1,14 @@
 class IAService:
-    def gerar_feedback(self, acertos: int, total: int):
-        # Aqui conectaria com OpenAI ou Gemini
-        # Por enquanto, é uma lógica simples (Simulação)
+    def gerar_feedback(self, acertos: int, total: int) -> str:
+        """
+        Gera um feedback baseado em heurísticas (regras simples).
+        Padrão Strategy: No futuro irei plugar uma IA real aqui 
+        sem precisar alterar as rotas ou os outros serviços.
+        """
+        # Proteção interna do serviço contra divisão por zero
+        if total <= 0:
+            return "Avaliação sem questões processadas."
+
         percentual = (acertos / total) * 100
         
         if percentual == 100:

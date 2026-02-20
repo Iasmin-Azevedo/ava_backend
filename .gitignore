@@ -1,0 +1,11 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Ambiente e Segredos
+.env
+venv/
+.venv/
+
+# Docker logs
+*.log
